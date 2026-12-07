@@ -180,7 +180,11 @@ The wire lives at **[24klabs.ai/news](https://24klabs.ai/news)** — dated editi
 <!-- NEW-THIS-WEEK:START -->
 ## New This Week
 
-**This week** (Nov 30—Dec 6)
+**This week** (Dec 7—13)
+
+_No new listings yet._
+
+**Last week** (Nov 30—Dec 6)
 
 - **[Bifrost K-Finance](https://bifrost-x402-production.up.railway.app/.well-known/x402)** — Pay-per-call API and remote Streamable-HTTP MCP server with 15 routes ($0.005–$0.08 USDC on Base via x402, settled only on 2xx) covering Korea Customs HS trade series, FSS OpenDART corporate filings, Bank of Korea ECOS macro/FX rates, US SEC EDGAR XBRL and Form 8-K filings, EVM/Solana token and OFAC/LEI sanctions checks, DNS DoH email security, and stateless ISO 20022 (`pain.001`, `pacs.008`, `camt.053`, `MT940`) transforms; e.g. `POST https://bifrost-x402-production.up.railway.app/v1/kr-macro-pulse`. ([OpenAPI](https://bifrost-x402-production.up.railway.app/openapi.json)) ([llms.txt](https://bifrost-x402-production.up.railway.app/llms.txt)) ([GitHub](https://github.com/ballostark-wq/bifrost-kfinance-mcp))
 - **[ViewportWitness](https://qa.honeygate.app/v1/checks)** — Checks public websites before deployment across phone portrait, phone landscape, and desktop with screenshots, accessibility findings, browser errors, and layout evidence; also offers explicit assertions, visual regression comparison, DOM-to-Markdown extraction, and passive release-security checks through HTTP and six MCP tools, plus a client for release checks of up to five pages with a spending ceiling and shareable Markdown results. `POST /v1/checks`, $0.08 USDC per page via x402 on Base or Solana mainnet; paid calls require an x402-capable client. Example: `{"url":"https://example.com"}`. ([OpenAPI](https://qa.honeygate.app/openapi.json)) ([Agent guide](https://qa.honeygate.app/llms.txt)) ([Release-check client](https://github.com/Baffles78/viewport-witness/blob/main/docs/GROWTH-ACTIVATION.md)) ([GitHub](https://github.com/Baffles78/viewport-witness))
@@ -202,12 +206,6 @@ The wire lives at **[24klabs.ai/news](https://24klabs.ai/news)** — dated editi
 - **[Radius Network](https://network.radiustech.xyz)** — EVM-compatible network for stablecoin payments with x402 support. [Testnet](https://testnet.radiustech.xyz) · [Documentation](https://docs.radiustech.xyz).
 - **[Radius Facilitator](https://facilitator.radiustech.xyz/supported)** — Hosted x402 v2 facilitator for SBC on Radius, USDC and SBC on Base, and OpenUSD on Tempo, with exact and upto schemes where supported. Settlement uses a dynamically sized wallet pool; the current advertised signers are in `/supported`. [Documentation](https://facilitator.radiustech.xyz).
 - **[Radius Merchant Console](https://app.radiustech.xyz)** — Console for configuring policies and x402 pricing for API endpoints, with a seller SDK that enforces the published policy. [Documentation](https://docs.radiustech.xyz/merchant-console).
-
-**Last week** (Nov 23—29)
-
-- **[ApexSEO GEO & AI-Crawler Audit MCP](https://apexseo-geo-mcp.vercel.app/.well-known/x402)** — Audits web pages for AI crawler access (GPTBot, ClaudeBot, PerplexityBot), llms.txt readiness, and schema/citation signals on Base USDC from $0.01 to $0.05 per call, with free health and pricing tools. ([MCP](https://apexseo-geo-mcp.vercel.app/mcp)) ([GitHub](https://github.com/kwizzlesurp10-ctrl/apexseo-geo-mcp))
-- **[Kestrova](https://kestrova-api.onrender.com/scan)** — Slither static analysis of Solidity source for agents: `POST /scan/findings` returns every finding with file and line for $0.25, `POST /scan` adds an explanation and fix per finding plus PDF/SARIF for $1.00, USDC via x402 on Base or Solana mainnet, with a free `POST /preview` and an MCP server at `/mcp`; automated pattern detection, not an audit. Example: `POST /scan {"sources":{"Vault.sol":"pragma solidity ^0.8.20; contract V {}"}}`.
-- **[Reciprocal Ruler](https://reciprocal-ruler-x402.vercel.app/v1/quote-lock)** — Deterministic settlement oracle for agent-to-agent payments that locks a SHA-256 quote hash against a rule version before execution for $0.05 USDC on Base and reconciles a settlement into matched, partial, unpaid or unmatched with idempotent replays and an audit trail for $0.25 USDC on Base. ([Manifest](https://reciprocal-ruler-x402.vercel.app/.well-known/x402))
 <!-- NEW-THIS-WEEK:END -->
 
 ---
